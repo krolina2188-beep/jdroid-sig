@@ -1,0 +1,61 @@
+:root {
+  /* Marca JDROID (extraída del logotipo oficial) */
+  --jdroid-red: #e11d24;
+  --jdroid-red-dark: #b91c1c;
+  --jdroid-red-soft: rgba(225, 29, 36, 0.12);
+  --jdroid-dark: #0d0f12;
+  --jdroid-dark-elevated: #161a21;
+  --jdroid-dark-border: #262c36;
+  --jdroid-silver: #cbd5e1;
+
+  /* Superficies UI */
+  --bg-app: #f3f5f8;
+  --bg-surface: #ffffff;
+  --bg-muted: #f8fafc;
+  --border-color: #e2e8f0;
+  --border-strong: #cbd5e1;
+
+  /* Tipografía */
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-on-dark: #f8fafc;
+
+  /* Semántica de estados */
+  --success-bg: #dcfce7;
+  --success-text: #15803d;
+  --success-border: #86efac;
+
+  --warning-bg: #fef3c7;
+  --warning-text: #b45309;
+  --warning-border: #fcd34d;
+
+  --danger-bg: #fee2e2;
+  --danger-text: #b91c1c;
+  --danger-border: #fca5a5;
+
+  --info-bg: #e0f2fe;
+  --info-text: #0369a1;
+  --info-border: #7dd3fc;
+
+  /* Colores de los 3 Carriles BPM */
+  --lane-ventas-bg: #e0f2fe;
+  --lane-ventas-border: #0284c7;
+  --lane-ventas-text: #075985;
+
+  --lane-propietarios-bg: #ecfccb;
+  --lane-propietarios-border: #65a30d;
+  --lane-propietarios-text: #3f6212;
+
+  --lane-sig-bg: #ffedd5;
+  --lane-sig-border: #ea580c;
+  --lane-sig-text: #9a3412;
+
+  /* Geometría y sombras */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 6px 18px rgba(15, 23, 42, 0.08);
+  --font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
